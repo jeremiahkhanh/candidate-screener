@@ -1,0 +1,7 @@
+name,years_experience,skills,current_title,location,salary_expectation,notes
+Priya Raman,8,"Go, PostgreSQL, Kubernetes, gRPC, Terraform",Staff Backend Engineer,"Austin, TX",175000,Led migration of a monolith to 12 Go services handling 40k rps
+Daniel Okafor,6,"Go, MySQL, Docker, AWS",Senior Software Engineer,Remote (US),165000,Built billing platform; some Kubernetes exposure via managed EKS
+Mei-Ling Chen,11,"Java, Spring, Kafka, PostgreSQL, Kubernetes",Principal Engineer,"Seattle, WA",210000,Deep distributed systems background but no production Go
+Tom Whitaker,3,"Python, Django, PostgreSQL",Software Engineer,"Austin, TX",120000,Strong SQL; no Go or container orchestration experience
+Aisha Karim,7,"Go, Kubernetes, PostgreSQL, Prometheus, distributed systems",Senior Platform Engineer,Remote (US),170000,Maintains an open-source Go operator with 4k stars
+Marco Bellini,5,"Node.js, TypeScript, MongoDB, React",Full Stack Engineer,"Miami, FL",145000,Mostly product work; interested in moving to backend
